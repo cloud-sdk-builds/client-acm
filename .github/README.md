@@ -1,12 +1,12 @@
 # 🟡 Community Browser CDN Build – JavaScript SDK Client Package
 
 This repository provides a **community-maintained, browser-ready distribution** of the npm module
-[`@aws-sdk/client-acm`](https://www.npmjs.com/package/@aws-sdk/client-acm/v/3.1195.0).
+[`@aws-sdk/client-acm`](https://www.npmjs.com/package/@aws-sdk/client-acm/v/3.1196.0).
 
 Refer to the links below for detailed documentation:
 - All Services - [https://cloud-sdk-builds.github.io](https://cloud-sdk-builds.github.io/)
 - @aws-sdk/client-acm - [https://cloud-sdk-builds.github.io/?sdk=client-acm](https://cloud-sdk-builds.github.io/?sdk=client-acm)
-- @aws-sdk/client-acm v3.1195.0 - [https://cloud-sdk-builds.github.io/?sdk=client-acm&version=3.1195.0](https://cloud-sdk-builds.github.io/?sdk=client-acm&version=3.1195.0)
+- @aws-sdk/client-acm v3.1196.0 - [https://cloud-sdk-builds.github.io/?sdk=client-acm&version=3.1196.0](https://cloud-sdk-builds.github.io/?sdk=client-acm&version=3.1196.0)
 
 Each package is **automatically built and published to a CDN**, allowing developers to use the SDK client **directly in browsers** with **zero bundling or build steps**.
 
@@ -33,13 +33,13 @@ You can use this package directly in the browser via **jsDelivr** using an **imp
 CDN URL
 
 ```text
-https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-acm@3.1195.0/index.min.mjs
+https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-acm@3.1196.0/index.min.mjs
 ```
 
 SRI SHA Hash
 
 ```text
-sha384-V8dtvSUd3NIvpZEn8stA32kAcFFiYwOE6DzaQDNJ1BURw6oiDyMd/MYMgs3bm5PK
+sha384-9ij2dLLfUaX1MKMoXYuIoKrv+eaFlpHH3Sx8/MyerT8rsz4i9DkEqgw4nEPkENjh
 ```
 
 ### 📌 Latest Version
@@ -66,10 +66,10 @@ ImportMap
 <script type="importmap">
       {
         "imports": {
-            "@aws-sdk/client-acm": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-acm@3.1195.0/index.min.mjs"
+            "@aws-sdk/client-acm": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-acm@3.1196.0/index.min.mjs"
         },
           "integrity": {
-            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-acm@3.1195.0/index.min.mjs": "sha384-V8dtvSUd3NIvpZEn8stA32kAcFFiYwOE6DzaQDNJ1BURw6oiDyMd/MYMgs3bm5PK"
+            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-acm@3.1196.0/index.min.mjs": "sha384-9ij2dLLfUaX1MKMoXYuIoKrv+eaFlpHH3Sx8/MyerT8rsz4i9DkEqgw4nEPkENjh"
         }
       }
 </script>
@@ -86,10 +86,10 @@ Full Importmap Example
             <script type="importmap">
                   {
                     "imports": {
-                        "@aws-sdk/client-acm": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-acm@3.1195.0/index.min.mjs"
+                        "@aws-sdk/client-acm": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-acm@3.1196.0/index.min.mjs"
                     },
                       "integrity": {
-                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-acm@3.1195.0/index.min.mjs": "sha384-V8dtvSUd3NIvpZEn8stA32kAcFFiYwOE6DzaQDNJ1BURw6oiDyMd/MYMgs3bm5PK"
+                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-acm@3.1196.0/index.min.mjs": "sha384-9ij2dLLfUaX1MKMoXYuIoKrv+eaFlpHH3Sx8/MyerT8rsz4i9DkEqgw4nEPkENjh"
                     }
                   }
             </script>
@@ -156,7 +156,7 @@ Replace
 
 When using CDN builds in production environments:
 
-* Always pin to a specific version (`@3.1195.0`)
+* Always pin to a specific version (`@3.1196.0`)
 * Avoid using `latest` in production to prevent unexpected breaking changes
 
 ---
@@ -176,7 +176,7 @@ https://github.com/cloud-sdk-builds/.github/issues
 This distribution follows the license terms included in the repository:
 
 ```
-https://github.com/cloud-sdk-builds/client-acm/blob/refs/tags/3.1195.0/LICENSE
+https://github.com/cloud-sdk-builds/client-acm/blob/refs/tags/3.1196.0/LICENSE
 ```
 
 ---
